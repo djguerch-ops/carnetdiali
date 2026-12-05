@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejoindre le test de Carnet Diali</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --vert: #00695C; --vert-clair: #13867A; --orange: #F5A623; --texte: #1b2b29; --gris: #5b6b68; --fond: #F6F1E7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte);
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+         font-size: 17px; line-height: 1.5; }
+  main { max-width: 520px; margin: 0 auto; padding: 22px 18px 40px; }
+  .langues { display: flex; justify-content: flex-end; gap: 8px; margin-bottom: 8px; }
+  .langues button { font: inherit; font-size: 15px; border: 1.5px solid var(--vert); background: transparent;
+                    color: var(--vert); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
+  .langues button.actif { background: var(--vert); color: #fff; }
+  header { text-align: center; margin-bottom: 18px; }
+  header img { width: 88px; height: 88px; border-radius: 22px; box-shadow: 0 6px 18px rgba(0,105,92,.18); }
+  h1 { color: var(--vert); font-size: 26px; line-height: 1.25; margin: 14px 0 6px; }
+  .intro { color: var(--gris); margin: 0; }
+  ol { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-direction: column; gap: 14px; }
+  li { background: #fff; border-radius: 18px; padding: 16px 16px 18px; box-shadow: 0 2px 10px rgba(0,0,0,.05);
+       display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; }
+  .num { width: 40px; height: 40px; border-radius: 50%; background: var(--orange); color: #fff; font-weight: 700;
+         font-size: 20px; display: flex; align-items: center; justify-content: center; }
+  h2 { font-size: 19px; margin: 6px 0 4px; }
+  li p { margin: 0 0 12px; color: var(--gris); font-size: 15.5px; }
+  .bouton { grid-column: 1 / -1; display: block; text-align: center; text-decoration: none; font-weight: 700;
+            background: var(--vert); color: #fff; padding: 14px 16px; border-radius: 14px; font-size: 17px; }
+  .bouton:active { background: var(--vert-clair); }
+  .important { margin-top: 18px; background: #FFF4DC; border-radius: 14px; padding: 14px 16px; font-size: 15.5px; }
+  .aide { margin-top: 18px; text-align: center; color: var(--gris); font-size: 15px; }
+  .aide a { color: var(--vert); }
+  [lang="ar"] { direction: rtl; }
+  .bloc { display: none; }
+  .bloc.visible { display: block; }
+</style>
+</head>
+<body>
+<main>
+  <div class="langues">
+    <button type="button" data-lang="fr" class="actif">Français</button>
+    <button type="button" data-lang="ar">العربية</button>
+  </div>
+
+  <header>
+    <img src="data:image/png;base64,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" alt="Carnet Diali">
+  </header>
+
+  <!-- ===== FRANÇAIS ===== -->
+  <section class="bloc visible" id="fr" lang="fr">
+    <header>
+      <h1>Rejoindre le test de Carnet Diali</h1>
+      <p class="intro">3 étapes, 1 minute. Utilise le compte Google de ton téléphone.</p>
+    </header>
+    <ol>
+      <li>
+        <div class="num">1</div>
+        <div>
+          <h2>Rejoins le groupe des testeurs</h2>
+          <p>Touche « Rejoindre le groupe » (<em>Join group</em>), puis reviens sur cette page.</p>
+        </div>
+        <a class="bouton" href="https://groups.google.com/g/testeurs-carnetdiali">Ouvrir le groupe</a>
+      </li>
+      <li>
+        <div class="num">2</div>
+        <div>
+          <h2>Inscris-toi au test</h2>
+          <p>Touche « Devenir testeur » (<em>Become a tester</em>).</p>
+        </div>
+        <a class="bouton" href="https://play.google.com/apps/testing/dz.carnet.carnet_credit">S'inscrire au test</a>
+      </li>
+      <li>
+        <div class="num">3</div>
+        <div>
+          <h2>Installe l'application</h2>
+          <p>Installe Carnet Diali depuis Google Play.</p>
+        </div>
+        <a class="bouton" href="https://play.google.com/store/apps/details?id=dz.carnet.carnet_credit">Installer depuis Google Play</a>
+      </li>
+    </ol>
+    <p class="important"><strong>Important :</strong> garde l'application installée et reste inscrit au test pendant au moins 14 jours.</p>
+    <p class="aide">Un problème ? Écris à <a href="mailto:carnetdiali@gmail.com">carnetdiali@gmail.com</a></p>
+  </section>
+
+  <!-- ===== العربية ===== -->
+  <section class="bloc" id="ar" lang="ar">
+    <header>
+      <h1>انضم إلى تجربة كارني ديالي</h1>
+      <p class="intro">3 خطوات، دقيقة واحدة. استعمل حساب Google الموجود في هاتفك.</p>
+    </header>
+    <ol>
+      <li>
+        <div class="num">1</div>
+        <div>
+          <h2>انضم إلى مجموعة المختبرين</h2>
+          <p>اضغط على «الانضمام إلى المجموعة» <span dir="ltr" style="white-space:nowrap">(Join group)</span>، ثم ارجع إلى هذه الصفحة.</p>
+        </div>
+        <a class="bouton" href="https://groups.google.com/g/testeurs-carnetdiali">فتح المجموعة</a>
+      </li>
+      <li>
+        <div class="num">2</div>
+        <div>
+          <h2>سجّل في التجربة</h2>
+          <p>اضغط على «أصبح مختبِرًا» <span dir="ltr" style="white-space:nowrap">(Become a tester)</span>.</p>
+        </div>
+        <a class="bouton" href="https://play.google.com/apps/testing/dz.carnet.carnet_credit">التسجيل في التجربة</a>
+      </li>
+      <li>
+        <div class="num">3</div>
+        <div>
+          <h2>ثبّت التطبيق</h2>
+          <p>ثبّت كارني ديالي من Google Play.</p>
+        </div>
+        <a class="bouton" href="https://play.google.com/store/apps/details?id=dz.carnet.carnet_credit">التثبيت من Google Play</a>
+      </li>
+    </ol>
+    <p class="important"><strong>مهم:</strong> احتفظ بالتطبيق مثبّتًا وابقَ مسجّلًا في التجربة لمدة 14 يومًا على الأقل.</p>
+    <p class="aide">مشكلة؟ راسلنا على <a href="mailto:carnetdiali@gmail.com" dir="ltr">carnetdiali@gmail.com</a></p>
+  </section>
+</main>
+<script>
+  (function () {
+    var boutons = document.querySelectorAll('.langues button');
+    function choisir(lang) {
+      document.querySelectorAll('.bloc').forEach(function (b) { b.classList.toggle('visible', b.id === lang); });
+      boutons.forEach(function (b) { b.classList.toggle('actif', b.dataset.lang === lang); });
+      document.documentElement.lang = lang;
+    }
+    boutons.forEach(function (b) { b.addEventListener('click', function () { choisir(b.dataset.lang); }); });
+    if ((navigator.language || '').toLowerCase().indexOf('ar') === 0) { choisir('ar'); }
+  })();
+</script>
+</body>
+</html>
